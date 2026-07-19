@@ -1,0 +1,32 @@
+{
+  "panchayat_name": "Konni Grama Panchayat",
+  "lsgi_code": "G03035",
+  "district": "Pathanamthitta",
+  "state": "Kerala",
+  "president_name": "Roji Abraham",
+  "president_ward": 20,
+  "vice_president_name": "Sobha Murali",
+  "vice_president_ward": 16,
+  "wards": [
+    {"ward_no": 1, "ward_name": "Anjilikunnu", "member": "Sangeetha Ravi", "role": "Member"},
+    {"ward_no": 2, "ward_name": "Kizhakkupuram", "member": "Jilsha Shaji", "role": "Member"},
+    {"ward_no": 3, "ward_name": "Chengara", "member": "Aji Kochukunju", "role": "Member"},
+    {"ward_no": 4, "ward_name": "Attachakkal", "member": "Sivadas", "role": "Member"},
+    {"ward_no": 5, "ward_name": "Thekkumala", "member": "Suryakala", "role": "Member"},
+    {"ward_no": 6, "ward_name": "Konnappara West", "member": "Sindhu MB", "role": "Member"},
+    {"ward_no": 7, "ward_name": "Athumpumkulam", "member": "Zacharia", "role": "Member"},
+    {"ward_no": 8, "ward_name": "Konnappara", "member": "Syam Kumar P S", "role": "Member"},
+    {"ward_no": 9, "ward_name": "Payyanamon", "member": "Mohanan", "role": "Member"},
+    {"ward_no": 10, "ward_name": "Perinjottackal", "member": "Jayakumar N", "role": "Member"},
+    {"ward_no": 11, "ward_name": "Muringamangalam", "member": "Anitha", "role": "Member"},
+    {"ward_no": 12, "ward_name": "Mangaram", "member": "Indukala V", "role": "Member"},
+    {"ward_no": 13, "ward_name": "Eliyarackal", "member": "Shyla Beegom B", "role": "Member"},
+    {"ward_no": 14, "ward_name": "Vakayar", "member": "Thomas Varghese", "role": "Member"},
+    {"ward_no": 15, "ward_name": "Madathilkavu", "member": "Praveen VP", "role": "Member"},
+    {"ward_no": 16, "ward_name": "Vattakkavu", "member": "Sobha Murali", "role": "Vice President"},
+    {"ward_no": 17, "ward_name": "Konni Town", "member": "Santhini A S", "role": "Member"},
+    {"ward_no": 18, "ward_name": "Civil Station", "member": "Siji S Shams", "role": "Member"},
+    {"ward_no": 19, "ward_name": "Mamoodu", "member": "Sujith", "role": "Member"},
+    {"ward_no": 20, "ward_name": "Chittoor", "member": "Roji Abraham", "role": "President"}
+  ]
+}
